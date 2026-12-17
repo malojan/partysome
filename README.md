@@ -1,4 +1,4 @@
-# PartySOME
+# PartySOME <img src="assets/partysome-logo.png" align="right" height="180" alt="PartySOME logo" />
 
 PartySOME tracks how political parties communicate on social media, and
 what they talk about while doing it. It combines party social media posts
